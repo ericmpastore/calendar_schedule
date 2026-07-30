@@ -1,3 +1,21 @@
+Date Range: August 1, 2026-August 7,2026
+
+Everyday activities:
+1. Check Bank account balances, budgets, and investments / divestments
+2. Personal Development: complete 2 workouts, read 10 pages, complete duolingo, log food and water, take progress photo, practice guitar for 15 minutes
+3. Professional development: Complete a Leetcode exercise, Push code to GitHub, Check Up on HubSpot/Upwork, Build out data mastery courses, Post to socials per Airtable
+4. Duty Day: Take Training, clear all tasks and emails, finish scans and reports
+
+Guidelines:
+1. Activities 1,2,and3 are daily activities that should only take 3 hours total, the workouts are 45 minutes each
+2. Activity 4 is work and should fit within Work Hours, training should only take 1 hour
+3. Each hour of the calendar should be filled with its own block. Every block will be exactly 1 hour
+
 Work Hours: 0900 - 1700
-Workout: 0700 - 0900
+Workout: 0700 - 0900, except on Tuesdays when it's at 1500-1700
 Call Ashley: 1700 - 1800
+Start Day: 0600-0700
+End Day: 2100-2200
+Sleep: 2200-0600
+Lunch: 1100-1200
+Dinner: 1800-1900
