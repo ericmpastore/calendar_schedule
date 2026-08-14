@@ -1,4 +1,4 @@
-Date Range: August 1, 2026-August 7,2026
+Date Range: August 15, 2026-August 21,2026
 
 Everyday activities:
 1. Check Bank account balances, budgets, and investments / divestments
@@ -10,6 +10,8 @@ Guidelines:
 1. Activities 1,2,and3 are daily activities that should only take 3 hours total, the workouts are 45 minutes each
 2. Activity 4 is work and should fit within Work Hours, training should only take 1 hour
 3. Each hour of the calendar should be filled with its own block. Every block will be exactly 1 hour
+4. On weekend days (Saturday and Sunday) move all activities toward the beginning of the day
+5. All events will have a location suffix of " @ Base" after them.
 
 Work Hours: 0900 - 1700
 Workout: 0700 - 0900, except on Tuesdays when it's at 1500-1700
